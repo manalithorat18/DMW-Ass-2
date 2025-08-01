@@ -1,0 +1,11 @@
+OrderID,Region,Product,Category,SellPrice,CostPrice,SalesPerson
+1001,North,Laptop,Electronics,60000,50000,Rahul Singh
+1002,South,Smartphone,Electronics,20000,15000,Priya Verma
+1003,East,Office Chair,Furniture,7000,4000,Aman Joshi
+1004,West,Desk,Furniture,10000,8000,Riya Mehra
+1005,North,Monitor,Electronics,12000,9000,Rahul Singh
+1006,South,Headphones,Accessories,3000,2000,Priya Verma
+1007,East,Mouse,Accessories,800,500,Aman Joshi
+1008,West,Keyboard,Accessories,1000,600,Riya Mehra
+1009,North,Tablet,Electronics,25000,19000,Rahul Singh
+1010,South,Bookshelf,Furniture,8000,6000,Priya Verma
